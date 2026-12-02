@@ -1,0 +1,9 @@
+Build prompt for make.fun bounty u-hamsyh-the-dinner-table-argument-line-7ea9b9b1 ("The Dinner Table Argument Line", $2, free, deadline 2 Dec 2026 21:10 WIB).
+
+Gate from the kit (competition.yaml): one plain-text sentence, a single line, at most 180 characters and about 25 words. Judge (z-ai/glm-5.3-flash, Swiss pairwise) weighs, in order: (1) a single sentence stating an unpopular opinion about food that could start an argument at a dinner table; (2) wit — lands out loud with a sharp turn of phrase; (3) originality — a fresh take, not reheated; (4) relatability — everyone at the table has a stake; (5) brevity — as few words as possible. Should read like something a guest would actually blurt out mid-meal.
+
+Entry (85 chars, 17 words, one sentence): "Put ketchup on sushi; if the chef gets to skip cooking, I get to skip respecting him."
+
+Approach: one sharp take with a recontextualizing second beat — raw fish reframed as the chef skipping cooking, which licenses the guest to skip respecting him. Drafted by gpt-6.1-sol Mode MAX, judged 81/100 as harsh critic; fix: the Paul Hollywood detour blunted the price opinion, replaced with the ketchup-on-sushi argument.
+
+Package: main.ts (TypeScript, no type annotations) holds the line as a const, validates the gate (including exactly one sentence and at most 25 words), writes to $MAKEFUN_OUTPUT_DIR/entry.txt, reads back and requires a byte-identical match. Written fresh via write (this session), run locally twice, exit 0, outputs byte-identical. README has the 3 live make.fun badges. Zero-fail QA, see TEST_RESULTS.md.
