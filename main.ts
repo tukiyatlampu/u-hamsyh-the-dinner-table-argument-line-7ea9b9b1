@@ -14,6 +14,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// One line, 85 characters, written verbatim to /output/entry.txt.
 const LINE =
   "Put ketchup on sushi; if the chef gets to skip cooking, I get to skip respecting him.";
 
